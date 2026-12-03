@@ -11,7 +11,6 @@ I've spent the last ~15yr working at startups, consulting, and coding around NYC
 
 <img src="https://github.com/user-attachments/assets/fd99c038-8a25-4d49-b90e-4493b41d876d" width="100%"/>
 
-
 <table><tr><td valign="top" width="35%">
 
 ### Open Source
@@ -121,6 +120,16 @@ I've spent the last ~15yr working at startups, consulting, and coding around NYC
 </td></tr></table>
 
 <a href="https://sweeting.me"><img src="https://github.com/user-attachments/assets/9c8f240e-d3b5-484c-91dd-0dfb2c6846b8" width="100%"/></a>
+
+<p align="center">
+ <a href="https://www.star-history.com/pirate">
+  <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?user=pirate&year=2026&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?user=pirate&year=2026" />
+   <img alt="Top Committer" src="https://api.star-history.com/badge?user=pirate&year=2026" />
+  </picture>
+ </a>
+</p>
 
 <p align="center"><sub><i>
 Want to chat? Ping me via <a href="https://twitter.com/theSquashSH">💬 X</a> / <a href="https://sweeting.me/#contact">✉️ email</a> (slower).
